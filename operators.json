@@ -1,0 +1,10 @@
+{
+    "joe": {
+        "operator": "Joe Manning",
+        "orcid": "0000-0002-3755-5902"
+    },
+    "default": {
+        "operator": "Not specified",
+        "orcid": null
+    }
+}
